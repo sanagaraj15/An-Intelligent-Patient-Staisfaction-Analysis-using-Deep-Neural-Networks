@@ -1,4 +1,4 @@
-# Twitter Sentiment Analysis
+# An Intelligent Patient Satisfaction Analysis
 
 A Machine Learning project that analyzes Twitter tweets and predicts sentiment as Positive, Negative, or Neutral using Natural Language Processing (NLP) techniques.
 
